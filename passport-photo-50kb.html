@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Passport Photo to 50KB Online Free – Squeeze</title>
+<meta name="description" content="Passport Photo to 50KB online for free. Works in your browser, no upload. Passport-size photos for exam and job forms often have limits like this. Check the exact limit your form asks for.">
+<link rel="canonical" href="https://samarkumar123628-cpu.github.io/Image-Compressor-/passport-photo-50kb.html">
+<meta name="claude:search" content="Squeeze is a free in-browser image compressor. Drop JPEG, PNG or WebP photos, choose a format, quality and maximum width, and see the smaller file size instantly before saving. Nothing is uploaded. Clean light and dark interface; also known as an image optimizer or photo resizer.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#e7ecef; --surface:#f6f8f9; --ink:#14212b; --muted:#5b6b77; --line:#c9d3d9;
+  --accent:#2438f0; --accent-ink:#fff; --good:#12794e; --warn:#a4501a;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#10171c; --surface:#18222a; --ink:#e8eef2; --muted:#93a4b0; --line:#2b3a45;
+    --accent:#7d8cff; --accent-ink:#0c1030; --good:#4cd39b; --warn:#f0a060; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#10171c; --surface:#18222a; --ink:#e8eef2; --muted:#93a4b0; --line:#2b3a45;
+  --accent:#7d8cff; --accent-ink:#0c1030; --good:#4cd39b; --warn:#f0a060; color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.5}
+main{max-width:760px;margin:0 auto;padding:40px 20px 64px}
+h1{font-size:clamp(2.4rem,9vw,4.2rem);line-height:.95;letter-spacing:-.035em;font-weight:800;margin:0 0 12px}
+.lede{color:var(--muted);max-width:46ch;margin:0 0 28px;font-size:1.05rem}
+.drop{display:block;border:2px dashed var(--line);border-radius:14px;background:var(--surface);padding:34px 20px;text-align:center;cursor:pointer;transition:border-color .15s,background .15s}
+.drop:hover,.drop.over,.drop:focus-within{border-color:var(--accent)}
+.drop.over{background:color-mix(in srgb,var(--accent) 8%,var(--surface))}
+.drop strong{display:block;font-size:1.2rem;font-weight:600}
+.drop span{color:var(--muted);font-size:.95rem}
+.drop input{position:absolute;opacity:0;width:1px;height:1px}
+.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;margin:22px 0;padding:18px;background:var(--surface);border:1px solid var(--line);border-radius:14px}
+.controls label{display:flex;flex-direction:column;gap:6px;font-size:.9rem;color:var(--muted);font-weight:600}
+.controls output{color:var(--ink)}
+select,input[type=number]{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;min-height:42px}
+input[type=range]{width:100%;accent-color:var(--accent);min-height:42px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.total{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:8px 0 14px;min-height:2.4rem}
+.total .big{font-size:2rem;font-weight:800;letter-spacing:-.03em;color:var(--good)}
+.total .small{color:var(--muted)}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+li{display:grid;grid-template-columns:64px 1fr auto;gap:14px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px}
+li img{width:64px;height:64px;object-fit:cover;border-radius:8px;background:var(--bg)}
+.name{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sizes{color:var(--muted);font-size:.9rem}
+.saved{font-weight:600;color:var(--good)}
+.saved.bad{color:var(--warn)}
+button{font:inherit;font-weight:600;cursor:pointer;border:0;border-radius:10px;padding:10px 16px;min-height:44px;background:var(--accent);color:var(--accent-ink)}
+button.ghost{background:transparent;color:var(--muted);border:1px solid var(--line)}
+button:disabled{opacity:.5;cursor:default}
+.msg{color:var(--muted);font-size:.9rem;min-height:1.4em;margin-top:10px}
+.sizes{margin-top:28px;font-size:.95rem}.sizes strong{display:block;margin-bottom:6px;color:var(--muted)}
+.sizes a{display:inline-block;margin:0 8px 8px 0;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--accent);text-decoration:none;font-weight:600}
+.faq{margin-top:36px}.faq h2{font-size:1.3rem;margin:0 0 10px}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px}
+.faq summary{cursor:pointer;font-weight:600}.faq p{margin:8px 0 0;color:var(--muted)}
+.privacy{margin-top:36px;color:var(--muted);font-size:.9rem}
+.links{margin-top:10px;font-size:.9rem}
+.links a{color:var(--accent);margin-right:16px}
+button.sm{min-height:36px;padding:4px 12px;font-size:.85rem;margin-left:8px}
+.ov{position:fixed;inset:0;z-index:50;background:rgba(10,15,20,.93);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:calc(20px + env(safe-area-inset-top,0px)) 20px calc(20px + env(safe-area-inset-bottom,0px));color:#fff}
+.cmp{position:relative;max-width:100%}
+.cmp img{display:block;max-width:100%;max-height:68vh}
+.cmp .b{position:absolute;inset:0;width:100%;height:100%;object-fit:fill}
+.ov input[type=range]{width:min(600px,90vw)}
+.ov .cap{font-size:.9rem;opacity:.8;text-align:center}
+@media (max-width:480px){li{grid-template-columns:52px 1fr;}li img{width:52px;height:52px}li button{grid-column:1/-1}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I compress an image to 50KB?", "acceptedAnswer": {"@type": "Answer", "text": "Drop your photo above. The target size is already set to 50KB, so Squeeze picks the best quality that fits. Then tap Save."}}, {"@type": "Question", "name": "Are my photos uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Everything happens inside your browser, so your photos never leave your device."}}, {"@type": "Question", "name": "What about the width and height in pixels?", "acceptedAnswer": {"@type": "Answer", "text": "Squeeze reduces the file size. If your form asks for exact pixel dimensions, use the Max width box and check the form\u2019s instructions."}}, {"@type": "Question", "name": "My file is still bigger than 50KB. What now?", "acceptedAnswer": {"@type": "Answer", "text": "Very large photos may not shrink enough at full size. Set a smaller max width, for example 800, and compress again."}}, {"@type": "Question", "name": "Is it free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Squeeze is free, with no sign-up and no watermark."}}]}</script>
+</head>
+<body>
+<main>
+  <h1>Passport photo to 50KB</h1>
+  <p class="lede">Passport-size photos for exam and job forms often have limits like this. Check the exact limit your form asks for. Drop in your photo and Squeeze reduces it to about 50KB. Nothing is uploaded.</p>
+
+  <label class="drop" id="drop">
+    <input type="file" id="file" accept="image/*" multiple>
+    <strong>Drop images here or tap to choose</strong>
+    <span>JPEG, PNG, WebP, GIF and more</span>
+  </label>
+
+  <div class="controls">
+    <label>Format
+      <select id="fmt">
+        <option value="image/jpeg">JPEG – best for photos</option>
+        <option value="image/webp">WebP – smallest files</option>
+        <option value="image/png">PNG – lossless, keeps transparency</option>
+      </select>
+    </label>
+    <label>Quality <output id="qv">75%</output>
+      <input type="range" id="q" min="10" max="100" value="75">
+    </label>
+    <label>Max width (px)
+      <input type="number" id="mw" min="16" step="10" placeholder="Original size" inputmode="numeric">
+    </label>
+    <label>Target size (KB)
+      <input type="number" id="tk" min="5" step="10" placeholder="Off" value="50" inputmode="numeric">
+    </label>
+  </div>
+
+  <div class="total" id="total" aria-live="polite"></div>
+  <ul id="list"></ul>
+  <div class="msg" id="msg" role="status"></div>
+  <nav class="sizes" aria-label="Compress to a specific size"><strong>Compress to a specific size</strong><a href="10kb.html">10KB</a><a href="20kb.html">20KB</a><a href="30kb.html">30KB</a><a href="50kb.html">50KB</a><a href="100kb.html">100KB</a><a href="150kb.html">150KB</a><a href="200kb.html">200KB</a><a href="500kb.html">500KB</a><a href="1mb.html">1MB</a><a href="signature-20kb.html">Signature 20KB</a><a href="passport-photo-50kb.html">Passport photo 50KB</a></nav>
+  <section class="faq"><h2>Frequently asked questions</h2><details><summary>How do I compress an image to 50KB?</summary><p>Drop your photo above. The target size is already set to 50KB, so Squeeze picks the best quality that fits. Then tap Save.</p></details><details><summary>Are my photos uploaded anywhere?</summary><p>No. Everything happens inside your browser, so your photos never leave your device.</p></details><details><summary>What about the width and height in pixels?</summary><p>Squeeze reduces the file size. If your form asks for exact pixel dimensions, use the Max width box and check the form’s instructions.</p></details><details><summary>My file is still bigger than 50KB. What now?</summary><p>Very large photos may not shrink enough at full size. Set a smaller max width, for example 800, and compress again.</p></details><details><summary>Is it free?</summary><p>Yes. Squeeze is free, with no sign-up and no watermark.</p></details></section>
+  <p class="privacy">Everything runs in your browser. Your images are never uploaded.</p>
+  <nav class="links" aria-label="Site pages"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a></nav>
+</main>
+
+<script>
+(function(){
+  var items=[], timer=null, runId=0;
+  var $=function(id){return document.getElementById(id)};
+  var drop=$('drop'), file=$('file'), fmt=$('fmt'), q=$('q'), qv=$('qv'), mw=$('mw'), list=$('list'), total=$('total'), msg=$('msg');
+  var ext={'image/jpeg':'jpg','image/webp':'webp','image/png':'png'};
+
+  function fmtSize(b){
+    if(b<1024) return b+' B';
+    if(b<1048576) return (b/1024).toFixed(b<10240?1:0)+' KB';
+    return (b/1048576).toFixed(2)+' MB';
+  }
+
+  function addFiles(fl){
+    var added=0;
+    Array.prototype.forEach.call(fl,function(f){
+      if(!/^image\//.test(f.type)) return;
+      items.push({file:f,blob:null,url:null,state:'pending'}); added++;
+    });
+    if(!added){msg.textContent='Those files aren’t images. Choose JPEG, PNG, WebP or GIF files.';return}
+    msg.textContent='';
+    run();
+  }
+
+  async function compress(it,type,quality,maxW){
+    var bmp=await createImageBitmap(it.file);
+    var w=bmp.width,h=bmp.height;
+    if(maxW&&w>maxW){h=Math.round(h*maxW/w);w=maxW}
+    var c=document.createElement('canvas');c.width=w;c.height=h;
+    var ctx=c.getContext('2d');
+    if(type==='image/jpeg'){ctx.fillStyle='#fff';ctx.fillRect(0,0,w,h)}
+    ctx.drawImage(bmp,0,0,w,h);
+    if(bmp.close) bmp.close();
+    function enc(qq){return new Promise(function(res,rej){
+      c.toBlob(function(b){b?res(b):rej(new Error('encode'))},type,type==='image/png'?undefined:qq);
+    })}
+    var tk=parseInt($('tk').value,10)||0;
+    if(tk&&type!=='image/png'){
+      var lo=.05,hi=.95,best=null;
+      for(var i=0;i<7;i++){var m=(lo+hi)/2,b=await enc(m);if(b.size<=tk*1024){best=b;lo=m}else hi=m}
+      return best||await enc(.05);
+    }
+    return enc(quality);
+  }
+
+  var crcT=(function(){var t=[];for(var n=0;n<256;n++){var c=n;for(var k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+  function crc(u){var c=-1;for(var i=0;i<u.length;i++)c=crcT[(c^u[i])&255]^(c>>>8);return(c^-1)>>>0}
+
+  async function zipAll(btn){
+    var te=new TextEncoder(),parts=[],cen=[],off=0,used={},n=0;
+    btn.disabled=true;
+    for(var i=0;i<items.length;i++){
+      var it=items[i];if(it.state!=='done')continue;
+      var base=it.file.name.replace(/\.[^.]+$/,'')+'-squeezed',nm=base,j=1;
+      while(used[nm])nm=base+'-'+(++j);used[nm]=1;nm+='.'+ext[it.type];
+      var d=new Uint8Array(await it.blob.arrayBuffer()),nb=te.encode(nm),cr=crc(d);
+      var h=new DataView(new ArrayBuffer(30));
+      h.setUint32(0,0x04034b50,true);h.setUint16(4,20,true);h.setUint16(6,0x0800,true);h.setUint16(12,33,true);
+      h.setUint32(14,cr,true);h.setUint32(18,d.length,true);h.setUint32(22,d.length,true);h.setUint16(26,nb.length,true);
+      var c=new DataView(new ArrayBuffer(46));
+      c.setUint32(0,0x02014b50,true);c.setUint16(4,20,true);c.setUint16(6,20,true);c.setUint16(8,0x0800,true);c.setUint16(14,33,true);
+      c.setUint32(16,cr,true);c.setUint32(20,d.length,true);c.setUint32(24,d.length,true);c.setUint16(28,nb.length,true);c.setUint32(42,off,true);
+      parts.push(h.buffer,nb,d);cen.push(c.buffer,nb);off+=30+nb.length+d.length;n++;
+    }
+    var csz=cen.reduce(function(a,b){return a+b.byteLength},0);
+    var e=new DataView(new ArrayBuffer(22));
+    e.setUint32(0,0x06054b50,true);e.setUint16(8,n,true);e.setUint16(10,n,true);e.setUint32(12,csz,true);e.setUint32(16,off,true);
+    try{
+      var dl=await getDl();
+      if(!dl){msg.textContent='Saving isn’t available in this view. Open the page in a browser to save files.';return}
+      await dl.save({filename:'squeezed-images.zip',data:new Blob(parts.concat(cen,[e.buffer]),{type:'application/zip'})});
+      msg.textContent='Saved squeezed-images.zip with '+n+' images.';
+    }catch(x){msg.textContent=(x&&x.code==='declined')?'Save cancelled.':'Couldn’t save the ZIP. Try again.'}
+    btn.disabled=false;
+  }
+
+  function compare(it){
+    var o=URL.createObjectURL(it.file),ov=document.createElement('div');
+    ov.className='ov';ov.setAttribute('role','dialog');ov.setAttribute('aria-label','Before and after');
+    ov.innerHTML='<div class="cmp"><img class="a" alt="Original"><img class="b" alt="Compressed"></div><input type="range" min="0" max="100" value="50" aria-label="Compare slider"><div class="cap"></div><button>Close</button>';
+    var a=ov.querySelector('.a'),b=ov.querySelector('.b'),r=ov.querySelector('input'),cl=ov.querySelector('button');
+    a.src=o;b.src=it.url;
+    ov.querySelector('.cap').textContent='Left: original ('+fmtSize(it.file.size)+'). Right: compressed ('+fmtSize(it.blob.size)+').';
+    function cut(){b.style.clipPath='inset(0 0 0 '+r.value+'%)'}cut();r.oninput=cut;
+    function close(){document.removeEventListener('keydown',key);URL.revokeObjectURL(o);ov.remove()}
+    function key(e){if(e.key==='Escape')close()}
+    document.addEventListener('keydown',key);cl.onclick=close;
+    document.body.appendChild(ov);cl.focus();
+  }
+
+  async function run(){
+    var my=++runId;
+    var type=fmt.value, quality=q.value/100, maxW=parseInt(mw.value,10)||0;
+    for(var i=0;i<items.length;i++){
+      var it=items[i]; it.state='working'; render();
+      try{
+        var b=await compress(it,type,quality,maxW);
+        if(my!==runId) return;
+        if(it.url) URL.revokeObjectURL(it.url);
+        it.blob=b; it.url=URL.createObjectURL(b); it.type=type; it.state='done';
+      }catch(e){ if(my!==runId) return; it.state='error'; }
+      render();
+    }
+  }
+
+  function render(){
+    list.textContent='';
+    var orig=0,now=0,done=0;
+    items.forEach(function(it,idx){
+      var li=document.createElement('li');
+      var img=document.createElement('img');img.alt='';
+      img.src=it.url||URL.createObjectURL(it.file); if(!it.url&&!it._p){it._p=img.src}
+      var mid=document.createElement('div');
+      var n=document.createElement('div');n.className='name';n.textContent=it.file.name;
+      var s=document.createElement('div');s.className='sizes';
+      var btn=document.createElement('button');
+      if(it.state==='done'){
+        orig+=it.file.size;now+=it.blob.size;done++;
+        var pct=Math.round((1-it.blob.size/it.file.size)*100);
+        s.textContent=fmtSize(it.file.size)+' → '+fmtSize(it.blob.size)+'  ';
+        var sv=document.createElement('span');sv.className='saved'+(pct<0?' bad':'');
+        sv.textContent=pct>=0?pct+'% smaller':(-pct)+'% larger – try lower quality';
+        s.appendChild(sv);
+        var cmp=document.createElement('button');cmp.className='ghost sm';cmp.textContent='Compare';
+        cmp.onclick=function(){compare(it)};s.appendChild(cmp);
+        btn.textContent='Save';
+        btn.onclick=function(){save(it,btn)};
+      }else if(it.state==='error'){
+        s.textContent='This image couldn’t be read. Try a different file.';
+        btn.textContent='Remove';btn.className='ghost';btn.onclick=function(){remove(idx)};
+      }else{
+        s.textContent='Compressing…';btn.textContent='Save';btn.disabled=true;
+      }
+      mid.appendChild(n);mid.appendChild(s);
+      li.appendChild(img);li.appendChild(mid);li.appendChild(btn);
+      list.appendChild(li);
+    });
+    total.textContent='';
+    if(done){
+      var big=document.createElement('span');big.className='big';
+      big.textContent=fmtSize(Math.max(orig-now,0))+' saved';
+      var sm=document.createElement('span');sm.className='small';
+      sm.textContent=done+(done===1?' image':' images')+': '+fmtSize(orig)+' → '+fmtSize(now);
+      var clr=document.createElement('button');clr.className='ghost';clr.textContent='Clear all';
+      clr.onclick=function(){items.forEach(function(i){if(i.url)URL.revokeObjectURL(i.url)});items=[];runId++;render()};
+      total.appendChild(big);total.appendChild(sm);
+      if(done>1){var z=document.createElement('button');z.textContent='Save all as ZIP';z.onclick=function(){zipAll(z)};total.appendChild(z)}
+      total.appendChild(clr);
+    }
+  }
+
+  function remove(i){items.splice(i,1);render()}
+
+  async function getDl(){
+    var d=null;
+    try{if(window.claude&&claude.use)d=await claude.use('downloads')}catch(e){}
+    if(d)return d;
+    return {save:async function(r){
+      var a=document.createElement('a');a.href=URL.createObjectURL(r.data);a.download=r.filename;
+      document.body.appendChild(a);a.click();a.remove();
+      setTimeout(function(){URL.revokeObjectURL(a.href)},5000);
+      return {status:'saved'};
+    }};
+  }
+
+  async function save(it,btn){
+    var base=it.file.name.replace(/\.[^.]+$/,'');
+    var name=base+'-squeezed.'+ext[it.type];
+    try{
+      var d=await getDl();
+      if(!d){msg.textContent='Saving isn’t available in this view. Open the page in a browser to save files.';return}
+      await d.save({filename:name,data:it.blob});
+      msg.textContent='Saved '+name+'.';
+    }catch(e){
+      msg.textContent=(e&&e.code==='declined')?'Save cancelled.':'Couldn’t save the file. Try again.';
+    }
+  }
+
+  function later(){clearTimeout(timer);timer=setTimeout(function(){if(items.length)run()},250)}
+  fmt.onchange=function(){q.disabled=fmt.value==='image/png';later()};
+  q.oninput=function(){qv.textContent=q.value+'%';later()};
+  mw.oninput=later;$('tk').oninput=later;
+  document.addEventListener('paste',function(e){var f=e.clipboardData&&e.clipboardData.files;if(f&&f.length)addFiles(f)});
+  file.onchange=function(){addFiles(file.files);file.value=''};
+  ['dragenter','dragover'].forEach(function(e){drop.addEventListener(e,function(ev){ev.preventDefault();drop.classList.add('over')})});
+  ['dragleave','drop'].forEach(function(e){drop.addEventListener(e,function(ev){ev.preventDefault();drop.classList.remove('over')})});
+  drop.addEventListener('drop',function(ev){addFiles(ev.dataTransfer.files)});
+})();
+</script>
+</body>
+</html>
